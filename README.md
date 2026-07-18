@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello👋! I am a 2nd year B.Tech. student from India passionate about web development and DSA.<br>📚Currently learning React and Node.js.<br>🧡I am an avid reader and love to paint.
+Hello👋! I am a 3rd year B.Tech. student from India passionate about web development and DSA.<br>📚Currently learning React and Node.js.<br>🧡I am an avid reader and love to paint.
 
 
 ## 🌐 Socials:
