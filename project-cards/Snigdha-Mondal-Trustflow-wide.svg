@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="245" viewBox="0 0 880 245">
+  <defs>
+    <clipPath id="left-clip"><path d="M 10 0 L 440 0 L 440 245 L 10 245 A 10 10 0 0 1 0 235 L 0 10 A 10 10 0 0 1 10 0 Z"/></clipPath>
+    <style>
+      .title { font-family: -apple-system, sans-serif; font-weight: 600; font-size: 24px; fill: #58a6ff; }
+      .desc { font-family: -apple-system, sans-serif; font-weight: 400; font-size: 16px; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect width="880" height="245" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <image href="" width="440" height="245" preserveAspectRatio="xMidYMid slice" clip-path="url(#left-clip)"/>
+  <line x1="440" y1="0" x2="440" y2="245" stroke="#30363d" stroke-width="1.5"/>
+  <text y="55" class="title"><tspan x="485" dy="0">TrustFlow</tspan>
+</text>
+  <text y="80" class="desc"><tspan x="485" dy="0">Freelance milestone escrow with autonomous AI</tspan>
+<tspan x="485" dy="22">inspection — powered by PayPal, Next.js,</tspan>
+<tspan x="485" dy="22">TypeScript, and Google Gemini.</tspan>
+</text>
+</svg>
