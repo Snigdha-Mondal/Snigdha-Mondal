@@ -1,0 +1,33 @@
+[
+  {
+    "add_divider": false,
+    "group_title": "",
+    "section_title": "",
+    "projects": [
+      {
+        "full_repo_path": "Snigdha-Mondal/Trustflow",
+        "layout": "wide",
+        "custom_title": "TrustFlow",
+        "custom_description": "Freelance milestone escrow with autonomous AI inspection — powered by PayPal, Next.js, TypeScript, and Google Gemini."
+      },
+      {
+        "full_repo_path": "Snigdha-Mondal/FaxRoll",
+        "layout": "grid",
+        "custom_title": "FaxRoll (Kiroween 2026)",
+        "custom_description": "Submission for Kiroween 2026 — turns articles & study PDFs into retro 1-page thermal fax summaries with dithered diagrams."
+      },
+      {
+        "full_repo_path": "Snigdha-Mondal/TriageBridge",
+        "layout": "grid",
+        "custom_title": "TriageBridge",
+        "custom_description": "Universal Multimodal Bridge for Emergency Medical Handoff & Medication Reconciliation."
+      },
+      {
+        "full_repo_path": "Snigdha-Mondal/SafeDrop",
+        "layout": "grid",
+        "custom_title": "SafeDrop (MLH x Hacktropica)",
+        "custom_description": "Built for MLH x Hacktropica Hack Day (Best Use Of Gemma Track Winner) — secure & reliable sharing built under 24-hour hackathon constraints."
+      }
+    ]
+  }
+]

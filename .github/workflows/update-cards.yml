@@ -1,0 +1,33 @@
+name: Update Project Cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Cards
+        uses: gnnrsc/readme-project-cards@main
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          projects_config: "projects-config.json"
+          background_color: "#0d1117"
+          title_color: "#58a6ff"
+          stats_color: "#8b949e"
+          border_radius: 10
+
+      - name: Commit and Push changes
+        uses: EndBug/add-and-commit@v9
+        with:
+          author_name: "GitHub Actions"
+          message: "docs(readme): update project cards"
+          add: "."
