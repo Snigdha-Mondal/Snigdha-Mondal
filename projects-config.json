@@ -10,6 +10,7 @@
         "custom_title": "TrustFlow",
         "custom_description": "Freelance milestone escrow with autonomous AI inspection — powered by PayPal, Next.js, TypeScript, and Google Gemini.",
         "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/trustflow-bryntum-gantt.png"
+      },
       {
         "full_repo_path": "Snigdha-Mondal/FaxRoll",
         "layout": "grid",
