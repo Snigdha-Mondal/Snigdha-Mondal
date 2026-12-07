@@ -11,8 +11,7 @@
   <line y1="160" x2="400" y2="160" stroke="#30363d" stroke-width="1.5"/>
   <text x="26" y="205" class="title"><tspan x="26" dy="0">TriageBridge</tspan>
 </text>
-  <text x="26" y="235" class="desc"><tspan x="26" dy="0">Universal Multimodal Bridge for</tspan>
-<tspan x="26" dy="26">Emergency Medical Handoff &amp; Medication</tspan>
-<tspan x="26" dy="26">Reconciliation.</tspan>
+  <text x="26" y="235" class="desc"><tspan x="26" dy="0">Multimodal ER medical handoff &amp;</tspan>
+<tspan x="26" dy="26">medication reconciliation with AI.</tspan>
 </text>
 </svg>
