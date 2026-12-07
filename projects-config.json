@@ -23,14 +23,14 @@
         "layout": "grid",
         "custom_title": "TriageBridge",
         "custom_description": "Multimodal ER medical handoff & medication reconciliation with AI.",
-        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/triagebridge-demo.gif"
+        "image_url": ""
       },
       {
         "full_repo_path": "Snigdha-Mondal/SafeDrop",
         "layout": "grid",
         "custom_title": "SafeDrop (MLH x Hacktropica)",
         "custom_description": "Built for MLH x Hacktropica Hack Day (Best Use Of Gemma Track Winner) — secure & reliable sharing built under 24-hour hackathon constraints.",
-        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/safedrop-demo.png"
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/safedrop-demo.gif"
       }
     ]
   }
