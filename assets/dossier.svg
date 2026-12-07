@@ -1,81 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="604" viewBox="0 0 1040 604">
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="684" viewBox="0 0 1060 684">
   <style>
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
     .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, "Courier New", monospace; font-size: 13.5px; white-space: pre; }
     .ascii { fill: #c9d1d9; }
-    .hdr { fill: #58a6ff; font-weight: bold; }
-    .div { fill: #30363d; }
-    .key { fill: #7ee787; font-weight: 600; }
-    .val { fill: #e6edf3; }
+    .hdr { fill: #c9d1d9; font-weight: bold; }
+    .dot { fill: #58a6ff; }
+    .key { fill: #ffa657; font-weight: 600; }
+    .dots { fill: #484f58; }
+    .val { fill: #a5d6ff; }
   </style>
-  <rect class="bg" x="1" y="1" width="1038" height="602" rx="10" />
-  
+  <rect class="bg" x="1" y="1" width="1058" height="682" rx="10" />
   <circle cx="22" cy="18" r="5" fill="#ff5f56" />
   <circle cx="38" cy="18" r="5" fill="#ffbd2e" />
   <circle cx="54" cy="18" r="5" fill="#27c93f" />
-  <text x="28" y="90" class="mono ascii" xml:space="preserve">                       .....</text>
-  <text x="28" y="110" class="mono ascii" xml:space="preserve">          .-::::::::-. .....</text>
-  <text x="28" y="130" class="mono ascii" xml:space="preserve">        .+++==*****=+++-</text>
-  <text x="28" y="150" class="mono ascii" xml:space="preserve">       -++%@@@@@@@@@@%=+:</text>
-  <text x="28" y="170" class="mono ascii" xml:space="preserve">      .+:%@@@@@#%@@@@@#+::</text>
-  <text x="28" y="190" class="mono ascii" xml:space="preserve">      +:+@@@@%*===%#@@@%-=</text>
-  <text x="28" y="210" class="mono ascii" xml:space="preserve">      =:=@@%**=====*%#@%-*.</text>
-  <text x="28" y="230" class="mono ascii" xml:space="preserve">      =:+#%%%*====*%%%#=-=-</text>
-  <text x="28" y="250" class="mono ascii" xml:space="preserve">     -+ .**%@%====*%@%%: :+</text>
-  <text x="28" y="270" class="mono ascii" xml:space="preserve">     .:--==%%=+====%%=*:-:-</text>
-  <text x="28" y="290" class="mono ascii" xml:space="preserve">       ...:+===****%%#@*-</text>
-  <text x="28" y="310" class="mono ascii" xml:space="preserve">           .-:====+=%@@@*</text>
-  <text x="28" y="330" class="mono ascii" xml:space="preserve">.--------.:-........-*@@=-</text>
-  <text x="28" y="350" class="mono ascii" xml:space="preserve">-:%#%###*+*+:... ..-=*##%=.</text>
-  <text x="28" y="370" class="mono ascii" xml:space="preserve">.:*@#@@@#==*:......-*=*=++=.</text>
-  <text x="28" y="390" class="mono ascii" xml:space="preserve"> -:+::++:-+*********%+*%=**-</text>
-  <text x="28" y="410" class="mono ascii" xml:space="preserve">  ..-+==:--=%%%##%%#%..::+:</text>
-  <text x="28" y="430" class="mono ascii" xml:space="preserve">      ..   =#%%%*%%%%.</text>
-  <text x="28" y="450" class="mono ascii" xml:space="preserve">           =%*%%=%*%%.</text>
-  <text x="28" y="470" class="mono ascii" xml:space="preserve">           =%%%%=%*%%.</text>
-  <text x="28" y="490" class="mono ascii" xml:space="preserve">           :===+:===+</text>
-  <text x="28" y="510" class="mono ascii" xml:space="preserve">             ..   .</text>
-  <text x="420" y="50" class="mono hdr">snigdha@mondal</text>
-  <text x="420" y="70" class="mono div">---------------------------------------------------------------------</text>
-  <text x="420" y="90" class="mono key">OS:</text>
-  <text x="585" y="90" class="mono val">Windows</text>
-  <text x="420" y="110" class="mono key">Uptime:</text>
-  <text x="585" y="110" class="mono val">2 years of dev experience</text>
-  <text x="420" y="130" class="mono key">Host:</text>
-  <text x="585" y="130" class="mono val">NSHM Knowledge Campus, Durgapur</text>
-  <text x="420" y="150" class="mono key">Role:</text>
-  <text x="585" y="150" class="mono val">Full-Stack &amp; AI Developer</text>
-  <text x="420" y="170" class="mono key">IDE:</text>
-  <text x="585" y="170" class="mono val">Kiro IDE, Antigravity</text>
-  <text x="420" y="190" class="mono key">Frontend:</text>
-  <text x="585" y="190" class="mono val">React.js, Next.js, Tailwind</text>
-  <text x="420" y="210" class="mono key">Backend:</text>
-  <text x="585" y="210" class="mono val">Python, Django, JavaScript, TypeScript</text>
-  <text x="420" y="230" class="mono key">Database:</text>
-  <text x="585" y="230" class="mono val">SQLite, MySQL, PostgreSQL</text>
-  <text x="420" y="250" class="mono key">Tools:</text>
-  <text x="585" y="250" class="mono val">Git, GitHub</text>
-  <text x="420" y="270" class="mono key">Languages.Real:</text>
-  <text x="585" y="270" class="mono val">Bengali, Hindi, English</text>
-  <text x="420" y="310" class="mono hdr">Achievements</text>
-  <text x="420" y="330" class="mono key">Winner:</text>
-  <text x="585" y="330" class="mono val">MLH x Hacktropica Hack Day 2026 (Best Use of Gemma)</text>
-  <text x="420" y="350" class="mono key">Regional Finalist:</text>
-  <text x="585" y="350" class="mono val">Google DeepMind x Cloud Startup Buildathon 2026</text>
-  <text x="420" y="370" class="mono key">Finalist:</text>
-  <text x="585" y="370" class="mono val">Hacktropica 2.0, Citadel 1.0, Innofusion 3.0</text>
-  <text x="420" y="390" class="mono key">Completionist:</text>
-  <text x="585" y="390" class="mono val">Hacktoberfest 2026</text>
-  <text x="420" y="430" class="mono hdr">Contacts</text>
-  <text x="420" y="450" class="mono key">Email:</text>
-  <text x="585" y="450" class="mono val">snigdhapop18@gmail.com</text>
-  <text x="420" y="470" class="mono key">GitHub:</text>
-  <text x="585" y="470" class="mono val">github.com/Snigdha-Mondal</text>
-  <text x="420" y="490" class="mono key">LinkedIn:</text>
-  <text x="585" y="490" class="mono val">linkedin.com/in/snigdhamondal1808</text>
-  <text x="420" y="510" class="mono key">X:</text>
-  <text x="585" y="510" class="mono val">@smondal_18</text>
-  <text x="420" y="550" class="mono hdr">Education</text>
-  <text x="420" y="570" class="mono key">Degree:</text>
-  <text x="585" y="570" class="mono val">Pursuing B.Tech. at NSHM Knowledge Campus, Durgapur</text>
+  <text x="28" y="130" class="mono ascii" xml:space="preserve">                       .....</text>
+  <text x="28" y="150" class="mono ascii" xml:space="preserve">          .-::::::::-. .....</text>
+  <text x="28" y="170" class="mono ascii" xml:space="preserve">        .+++==*****=+++-</text>
+  <text x="28" y="190" class="mono ascii" xml:space="preserve">       -++%@@@@@@@@@@%=+:</text>
+  <text x="28" y="210" class="mono ascii" xml:space="preserve">      .+:%@@@@@#%@@@@@#+::</text>
+  <text x="28" y="230" class="mono ascii" xml:space="preserve">      +:+@@@@%*===%#@@@%-=</text>
+  <text x="28" y="250" class="mono ascii" xml:space="preserve">      =:=@@%**=====*%#@%-*.</text>
+  <text x="28" y="270" class="mono ascii" xml:space="preserve">      =:+#%%%*====*%%%#=-=-</text>
+  <text x="28" y="290" class="mono ascii" xml:space="preserve">     -+ .**%@%====*%@%%: :+</text>
+  <text x="28" y="310" class="mono ascii" xml:space="preserve">     .:--==%%=+====%%=*:-:-</text>
+  <text x="28" y="330" class="mono ascii" xml:space="preserve">       ...:+===****%%#@*-</text>
+  <text x="28" y="350" class="mono ascii" xml:space="preserve">           .-:====+=%@@@*</text>
+  <text x="28" y="370" class="mono ascii" xml:space="preserve">.--------.:-........-*@@=-</text>
+  <text x="28" y="390" class="mono ascii" xml:space="preserve">-:%#%###*+*+:... ..-=*##%=.</text>
+  <text x="28" y="410" class="mono ascii" xml:space="preserve">.:*@#@@@#==*:......-*=*=++=.</text>
+  <text x="28" y="430" class="mono ascii" xml:space="preserve"> -:+::++:-+*********%+*%=**-</text>
+  <text x="28" y="450" class="mono ascii" xml:space="preserve">  ..-+==:--=%%%##%%#%..::+:</text>
+  <text x="28" y="470" class="mono ascii" xml:space="preserve">      ..   =#%%%*%%%%.</text>
+  <text x="28" y="490" class="mono ascii" xml:space="preserve">           =%*%%=%*%%.</text>
+  <text x="28" y="510" class="mono ascii" xml:space="preserve">           =%%%%=%*%%.</text>
+  <text x="28" y="530" class="mono ascii" xml:space="preserve">           :===+:===+</text>
+  <text x="28" y="550" class="mono ascii" xml:space="preserve">             ..   .</text>
+  <text x="420" y="50" class="mono hdr" xml:space="preserve">snigdha@mondal -----------------------------------------------------------</text>
+  <text x="420" y="70" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">OS: </tspan><tspan class="dots">............................................................</tspan><tspan class="val"> Windows</tspan></text>
+  <text x="420" y="90" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Uptime: </tspan><tspan class="dots">......................................</tspan><tspan class="val"> 2 years of dev experience</tspan></text>
+  <text x="420" y="110" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Host: </tspan><tspan class="dots">..................................</tspan><tspan class="val"> NSHM Knowledge Campus, Durgapur</tspan></text>
+  <text x="420" y="130" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Role: </tspan><tspan class="dots">........................................</tspan><tspan class="val"> Full-Stack &amp; AI Developer</tspan></text>
+  <text x="420" y="150" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">IDE: </tspan><tspan class="dots">.............................................</tspan><tspan class="val"> Kiro IDE, Antigravity</tspan></text>
+  <text x="420" y="170" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Frontend: </tspan><tspan class="dots">..................................</tspan><tspan class="val"> React.js, Next.js, Tailwind</tspan></text>
+  <text x="420" y="190" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Backend: </tspan><tspan class="dots">........................</tspan><tspan class="val"> Python, Django, JavaScript, TypeScript</tspan></text>
+  <text x="420" y="210" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Database: </tspan><tspan class="dots">....................................</tspan><tspan class="val"> SQLite, MySQL, PostgreSQL</tspan></text>
+  <text x="420" y="230" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Tools: </tspan><tspan class="dots">.....................................................</tspan><tspan class="val"> Git, GitHub</tspan></text>
+  <text x="420" y="250" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Languages.Real: </tspan><tspan class="dots">................................</tspan><tspan class="val"> Bengali, Hindi, English</tspan></text>
+  <text x="420" y="290" class="mono hdr" xml:space="preserve">- Achievements -----------------------------------------------------------</text>
+  <text x="420" y="310" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Winner: </tspan><tspan class="dots">............</tspan><tspan class="val"> MLH x Hacktropica Hack Day 2026 (Best Use of Gemma)</tspan></text>
+  <text x="420" y="330" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Regional Finalist: </tspan><tspan class="dots">.....</tspan><tspan class="val"> Google DeepMind x Cloud Startup Buildathon 2026</tspan></text>
+  <text x="420" y="350" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Finalist: </tspan><tspan class="dots">.................</tspan><tspan class="val"> Hacktropica 2.0, Citadel 1.0, Innofusion 3.0</tspan></text>
+  <text x="420" y="370" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Completionist: </tspan><tspan class="dots">......................................</tspan><tspan class="val"> Hacktoberfest 2026</tspan></text>
+  <text x="420" y="410" class="mono hdr" xml:space="preserve">- Contacts ---------------------------------------------------------------</text>
+  <text x="420" y="430" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Email: </tspan><tspan class="dots">..........................................</tspan><tspan class="val"> snigdhapop18@gmail.com</tspan></text>
+  <text x="420" y="450" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">GitHub: </tspan><tspan class="dots">......................................</tspan><tspan class="val"> github.com/Snigdha-Mondal</tspan></text>
+  <text x="420" y="470" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">LinkedIn: </tspan><tspan class="dots">............................</tspan><tspan class="val"> linkedin.com/in/snigdhamondal1808</tspan></text>
+  <text x="420" y="490" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">X: </tspan><tspan class="dots">.........................................................</tspan><tspan class="val"> @smondal_18</tspan></text>
+  <text x="420" y="530" class="mono hdr" xml:space="preserve">- Education --------------------------------------------------------------</text>
+  <text x="420" y="550" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Degree: </tspan><tspan class="dots">............</tspan><tspan class="val"> Pursuing B.Tech. at NSHM Knowledge Campus, Durgapur</tspan></text>
+  <text x="420" y="590" class="mono hdr" xml:space="preserve">- GitHub Stats -----------------------------------------------------------</text>
+  <text x="420" y="610" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Repos: </tspan><tspan class="dots">...................................</tspan><tspan class="val"> 0 {Contributed: 0} | Stars: 0</tspan></text>
+  <text x="420" y="630" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Commits: </tspan><tspan class="dots">..............................................</tspan><tspan class="val"> 0 | Followers: 0</tspan></text>
+  <text x="420" y="650" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Lines of Code on GitHub: </tspan><tspan class="dots">................................</tspan><tspan class="val"> 0 ( 0++, 0-- )</tspan></text>
 </svg>

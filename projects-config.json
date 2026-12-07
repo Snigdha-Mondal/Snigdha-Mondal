@@ -8,25 +8,29 @@
         "full_repo_path": "Snigdha-Mondal/Trustflow",
         "layout": "wide",
         "custom_title": "TrustFlow",
-        "custom_description": "Freelance milestone escrow with autonomous AI inspection — powered by PayPal, Next.js, TypeScript, and Google Gemini."
+        "custom_description": "Freelance milestone escrow with autonomous AI inspection — powered by PayPal, Next.js, TypeScript, and Google Gemini.",
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Trustflow/blob/main/docs/images/trustflow-bryntum-gantt.png"
       },
       {
         "full_repo_path": "Snigdha-Mondal/FaxRoll",
         "layout": "grid",
         "custom_title": "FaxRoll (Kiroween 2026)",
-        "custom_description": "Submission for Kiroween 2026 — turns articles & study PDFs into retro 1-page thermal fax summaries with dithered diagrams."
+        "custom_description": "Submission for Kiroween 2026 — turns articles & study PDFs into retro 1-page thermal fax summaries with dithered diagrams.",
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/FaxRoll/blob/main/docs/images/faxroll-thumbnail.gif"
       },
       {
         "full_repo_path": "Snigdha-Mondal/TriageBridge",
         "layout": "grid",
         "custom_title": "TriageBridge",
-        "custom_description": "Universal Multimodal Bridge for Emergency Medical Handoff & Medication Reconciliation."
+        "custom_description": "Multimodal ER medical handoff & medication reconciliation with AI.",
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/triagebridge-demo.gif"
       },
       {
         "full_repo_path": "Snigdha-Mondal/SafeDrop",
         "layout": "grid",
         "custom_title": "SafeDrop (MLH x Hacktropica)",
-        "custom_description": "Built for MLH x Hacktropica Hack Day (Best Use Of Gemma Track Winner) — secure & reliable sharing built under 24-hour hackathon constraints."
+        "custom_description": "Built for MLH x Hacktropica Hack Day (Best Use Of Gemma Track Winner) — secure & reliable sharing built under 24-hour hackathon constraints.",
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/safedrop-demo.png"
       }
     ]
   }
