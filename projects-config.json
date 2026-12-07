@@ -9,14 +9,13 @@
         "layout": "wide",
         "custom_title": "TrustFlow",
         "custom_description": "Freelance milestone escrow with autonomous AI inspection — powered by PayPal, Next.js, TypeScript, and Google Gemini.",
-        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Trustflow/blob/main/docs/images/trustflow-bryntum-gantt.png"
-      },
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/trustflow-bryntum-gantt.png"
       {
         "full_repo_path": "Snigdha-Mondal/FaxRoll",
         "layout": "grid",
         "custom_title": "FaxRoll (Kiroween 2026)",
         "custom_description": "Submission for Kiroween 2026 — turns articles & study PDFs into retro 1-page thermal fax summaries with dithered diagrams.",
-        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/FaxRoll/blob/main/docs/images/faxroll-thumbnail.gif"
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/faxroll-thumbnail.gif"
       },
       {
         "full_repo_path": "Snigdha-Mondal/TriageBridge",
