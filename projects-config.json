@@ -23,7 +23,7 @@
         "layout": "grid",
         "custom_title": "TriageBridge",
         "custom_description": "Multimodal ER medical handoff & medication reconciliation with AI.",
-        "image_url": ""
+        "image_url": "https://raw.githubusercontent.com/Snigdha-Mondal/Snigdha-Mondal/main/assets/triagebridge-demo.png"
       },
       {
         "full_repo_path": "Snigdha-Mondal/SafeDrop",
