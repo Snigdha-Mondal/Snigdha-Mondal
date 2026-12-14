@@ -132,4 +132,4 @@ svg = re.sub(r'  <text x="420" y="630".*?</text>', row_commits, svg)
 svg = re.sub(r'  <text x="420" y="650".*?</text>', row_loc, svg)
 
 with open(SVG_PATH, "w", encoding="utf-8") as f:
-    f.write(svg)
+    f.write(svg) 
