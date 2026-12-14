@@ -1,6 +1,8 @@
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "Snigdha-Mondal")
@@ -8,10 +10,31 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 SVG_PATH = "assets/dossier.svg"
 LINE_LEN = 74
 
-QUERY = """
+
+def graphql(query, variables):
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": variables}).encode(),
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "Content-Type": "application/json",
+            "User-Agent": "dossier-updater",
+        },
+    )
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode())["data"]
+        except urllib.error.HTTPError as e:
+            if e.code in (502, 503, 504) and attempt < 2:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise
+
+
+SUMMARY_QUERY = """
 query($login: String!) {
   user(login: $login) {
-    id
     followers { totalCount }
     repositoriesContributedTo(contributionTypes: [COMMIT, PULL_REQUEST, REPOSITORY]) {
       totalCount
@@ -20,21 +43,29 @@ query($login: String!) {
       totalCommitContributions
       restrictedContributionsCount
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
       nodes {
+        name
         stargazerCount
-        defaultBranchRef {
-          target {
-            ... on Commit {
-              history(first: 100) {
-                nodes {
-                  additions
-                  deletions
-                  author {
-                    user { login }
-                  }
-                }
+      }
+    }
+  }
+}
+"""
+
+REPO_LOC_QUERY = """
+query($login: String!, $name: String!) {
+  repository(owner: $login, name: $name) {
+    defaultBranchRef {
+      target {
+        ... on Commit {
+          history(first: 50) {
+            nodes {
+              additions
+              deletions
+              author {
+                user { login }
               }
             }
           }
@@ -45,39 +76,35 @@ query($login: String!) {
 }
 """
 
-req = urllib.request.Request(
-    "https://api.github.com/graphql",
-    data=json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode(),
-    headers={
-        "Authorization": f"Bearer {TOKEN}",
-        "Content-Type": "application/json",
-        "User-Agent": "dossier-updater",
-    },
-)
-with urllib.request.urlopen(req) as resp:
-    data = json.loads(resp.read().decode())["data"]["user"]
+user = graphql(SUMMARY_QUERY, {"login": USERNAME})["user"]
 
-repos = data["repositories"]["totalCount"]
-contributed = data["repositoriesContributedTo"]["totalCount"]
-followers = data["followers"]["totalCount"]
-cc = data["contributionsCollection"]
+repos = user["repositories"]["totalCount"]
+contributed = user["repositoriesContributedTo"]["totalCount"]
+followers = user["followers"]["totalCount"]
+cc = user["contributionsCollection"]
 commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
 
-stars = 0
+repo_nodes = user["repositories"]["nodes"]
+stars = sum(r["stargazerCount"] for r in repo_nodes)
+
 added = 0
 deleted = 0
-for repo in data["repositories"]["nodes"]:
-    stars += repo["stargazerCount"]
-    branch = repo.get("defaultBranchRef")
-    if not branch or not branch.get("target"):
+for r in repo_nodes[:30]:
+    try:
+        repo_data = graphql(REPO_LOC_QUERY, {"login": USERNAME, "name": r["name"]})["repository"]
+        branch = (repo_data or {}).get("defaultBranchRef")
+        if not branch or not branch.get("target"):
+            continue
+        for c in branch["target"].get("history", {}).get("nodes", []):
+            author = (c.get("author") or {}).get("user")
+            if author and author.get("login", "").lower() == USERNAME.lower():
+                added += c.get("additions", 0)
+                deleted += c.get("deletions", 0)
+    except Exception:
         continue
-    for c in branch["target"].get("history", {}).get("nodes", []):
-        author = (c.get("author") or {}).get("user")
-        if author and author.get("login", "").lower() == USERNAME.lower():
-            added += c.get("additions", 0)
-            deleted += c.get("deletions", 0)
 
 loc_total = added + deleted
+
 
 def format_row(y, key, val):
     prefix = f". {key} "
@@ -91,6 +118,7 @@ def format_row(y, key, val):
         f'<tspan class="val">{suffix}</tspan>'
         f"</text>"
     )
+
 
 with open(SVG_PATH, "r", encoding="utf-8") as f:
     svg = f.read()
