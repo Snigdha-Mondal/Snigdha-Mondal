@@ -127,9 +127,9 @@ row_repos = format_row(610, "Repos:", f"{repos:,} {{Contributed: {contributed:,}
 row_commits = format_row(630, "Commits:", f"{commits:,} | Followers: {followers:,}")
 row_loc = format_row(650, "Lines of Code on GitHub:", f"{loc_total:,} ( {added:,}++, {deleted:,}-- )")
 
-svg = re.sub(r'  <text x="420" y="610".*?</text>', row_repos, svg)
-svg = re.sub(r'  <text x="420" y="630".*?</text>', row_commits, svg)
-svg = re.sub(r'  <text x="420" y="650".*?</text>', row_loc, svg)
+svg = re.sub(r'  <text x="420" y="630".*?</text>', row_repos, svg)
+svg = re.sub(r'  <text x="420" y="650".*?</text>', row_commits, svg)
+svg = re.sub(r'  <text x="420" y="670".*?</text>', row_loc, svg)
 
 with open(SVG_PATH, "w", encoding="utf-8") as f:
     f.write(svg) 
