@@ -123,9 +123,9 @@ def format_row(y, key, val):
 with open(SVG_PATH, "r", encoding="utf-8") as f:
     svg = f.read()
 
-row_repos = format_row(610, "Repos:", f"{repos:,} {{Contributed: {contributed:,}}} | Stars: {stars:,}")
-row_commits = format_row(630, "Commits:", f"{commits:,} | Followers: {followers:,}")
-row_loc = format_row(650, "Lines of Code on GitHub:", f"{loc_total:,} ( {added:,}++, {deleted:,}-- )")
+row_repos = format_row(630, "Repos:", f"{repos:,} {{Contributed: {contributed:,}}} | Stars: {stars:,}")
+row_commits = format_row(650, "Commits:", f"{commits:,} | Followers: {followers:,}")
+row_loc = format_row(670, "Lines of Code on GitHub:", f"{loc_total:,} ( {added:,}++, {deleted:,}-- )")
 
 svg = re.sub(r'  <text x="420" y="630".*?</text>', row_repos, svg)
 svg = re.sub(r'  <text x="420" y="650".*?</text>', row_commits, svg)
