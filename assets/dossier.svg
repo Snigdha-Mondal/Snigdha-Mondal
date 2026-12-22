@@ -62,5 +62,5 @@
   <text x="420" y="610" class="mono hdr" xml:space="preserve">- GitHub Stats -----------------------------------------------------------</text>
   <text x="420" y="610" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Repos: </tspan><tspan class="dots">..................................</tspan><tspan class="val"> 19 {Contributed: 2} | Stars: 0</tspan></text>
   <text x="420" y="630" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Repos: </tspan><tspan class="dots">..................................</tspan><tspan class="val"> 19 {Contributed: 3} | Stars: 0</tspan></text>
-  <text x="420" y="650" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Commits: </tspan><tspan class="dots">............................................</tspan><tspan class="val"> 352 | Followers: 5</tspan></text>
+  <text x="420" y="650" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Commits: </tspan><tspan class="dots">............................................</tspan><tspan class="val"> 352 | Followers: 7</tspan></text>
 </svg>
